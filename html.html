@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>My Favorite Singers</title>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+ <style>
+   body { background-color: #ec8e8e; }
+   h1 { text-align: center; margin-top: 20px; color: #ffffff; }
+   img { width: 100%; border-radius: 10px; }
+ </style>
+</head>
+<body>
+ <div class="container mt-4">
+   <h1 style="color: #000000;">My Favorite Singers</h1>
+   <div class="row mt-4">
+     <div class="col-sm-4 text-center">
+       <img src="image/singer1.jpeg" alt="Ariana Grande">
+     </div>
+     <div class="col-sm-8">
+       <table class="table table-bordered table-striped">
+         <thead class="table-primary">
+           <tr>
+             <th>Name</th>
+             <th>Best Song</th>
+             <th>Hometown</th>
+             <th>DOB</th>
+           </tr>
+         </thead>
+         <tbody id="singers-table"></tbody>
+       </table>
+     </div>
+   </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+ <script src="js/main.js"></script>
+</body>
+</html>
